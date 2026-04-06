@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GB Asistencia 24H | Grúa y asistencia en carretera en Terrassa, Vacarisses y alrededores</title>
+  <meta name="description" content="GB Asistencia 24H ofrece grúa y asistencia en carretera 24 horas en Terrassa, Vacarisses y alrededores. Traslado de vehículos, cambio de rueda, pinchazos, batería y apertura.">
+  <meta name="theme-color" content="#f59e0b">
+  <style>
+    :root{
+      --bg:#0b0b0c;
+      --panel:#121214;
+      --text:#f5f5f5;
+      --muted:#cbd5e1;
+      --line:rgba(255,255,255,.10);
+      --accent:#f59e0b;
+      --accent2:#fb923c;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --max:1200px;
+      --radius:26px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(var(--max), calc(100% - 32px));margin:0 auto}
+    .nav{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter:blur(12px);
+      background:rgba(8,8,9,.62);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      min-height:78px;
+    }
+    .brand{display:flex;align-items:center;gap:14px;min-width:0}
+    .brand-logo{
+      width:68px;height:68px;border-radius:18px;overflow:hidden;
+      background:transparent;border:none;box-shadow:none;flex:0 0 auto;
+    }
+    .brand-logo img{width:100%;height:100%;object-fit:contain}
+    .brand-text strong{display:block;font-size:1.15rem}
+    .brand-text span{display:block;font-size:.92rem;color:#e5e7eb}
+    .nav-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:14px 20px;border-radius:18px;font-weight:800;
+      border:1px solid rgba(255,255,255,.10);transition:.2s ease;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#111}
+    .btn-secondary{background:rgba(255,255,255,.06);color:#fff}
+    .btn-dark{background:#111;color:#fff;border-color:#111}
+    .btn-lightline{background:rgba(255,255,255,.12);color:#111;border-color:rgba(17,17,17,.18)}
+    .hero{
+      position:relative;overflow:hidden;min-height:92vh;
+      background:
+        linear-gradient(rgba(0,0,0,.68), rgba(0,0,0,.76)),
+        url('tow2.jpeg') center center / contain no-repeat,
+        #0b0b0c;
+      border-bottom:1px solid var(--line);
+    }
+    .hero::before{
+      content:"";position:absolute;inset:0;
+      background:linear-gradient(90deg, rgba(0,0,0,.32), rgba(0,0,0,.06) 48%, rgba(245,158,11,.10));
+      pointer-events:none;
+    }
+    .hero::after{
+      content:"";position:absolute;inset:auto 0 0 0;height:140px;
+      background:linear-gradient(180deg, rgba(11,11,12,0), rgba(11,11,12,1));
+      pointer-events:none;
+    }
+    .hero-grid{
+      position:relative;z-index:1;
+      display:grid;grid-template-columns:1.08fr .92fr;gap:32px;align-items:center;
+      padding:52px 0 84px;
+    }
+    .eyebrow{
+      display:inline-block;padding:8px 14px;border-radius:999px;font-weight:700;font-size:.92rem;
+      background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.25);color:#ffd58a;
+    }
+    h1{
+      margin:18px 0 16px;
+      font-size:clamp(2.5rem, 5vw, 4.7rem);
+      line-height:1.02;letter-spacing:-.03em;
+    }
+    .lead{font-size:clamp(1.05rem,1.8vw,1.28rem);color:#e5e7eb;max-width:760px}
+    .cta-row,.contact-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+    .stat{
+      padding:18px;border-radius:20px;background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);box-shadow:var(--shadow);
+    }
+    .stat strong{display:block;font-size:1.55rem;color:#ffbe55}
+    .stat span{color:#d1d5db;font-size:.95rem}
+    .hero-card{
+      border-radius:30px;overflow:hidden;background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.10);box-shadow:var(--shadow);
+    }
+    .hero-card-top{
+      aspect-ratio:4/3;
+      background:
+        linear-gradient(rgba(0,0,0,.08), rgba(0,0,0,.22)),
+        url('tow1.jpeg') center center / contain no-repeat,
+        #161616;
+    }
+    .hero-card-bottom{padding:24px;background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02))}
+    .hero-card h2{margin:0 0 10px;font-size:1.8rem}
+    .hero-card p{margin:0;color:#d1d5db}
+    section{padding:78px 0}
+    .section-head{max-width:760px;margin-bottom:28px}
+    .kicker{color:#ffbe55;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem}
+    .section-head h2{margin:12px 0 10px;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05}
+    .section-head p{margin:0;color:var(--muted);font-size:1.06rem}
+    .services{
+      background:
+        linear-gradient(rgba(11,11,12,.92), rgba(11,11,12,.96)),
+        url('tow1.jpeg') center center / contain no-repeat fixed,
+        #101010;
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+    }
+    .grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.04));
+      border:1px solid rgba(255,255,255,.10);border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+    }
+    .card-image{
+      aspect-ratio:16/10;background:#fff;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .card-image img{width:100%;height:100%;object-fit:cover}
+    .card-body{padding:18px 18px 20px}
+    .card h3{margin:0 0 8px;font-size:1.2rem}
+    .card p{margin:0;color:#d1d5db;font-size:.98rem}
+    .tarifas-wrap{display:grid;gap:28px;grid-template-columns:1fr .92fr;align-items:start}
+    .pricing-list{display:grid;gap:12px}
+    .price-row{
+      display:flex;align-items:flex-start;justify-content:space-between;gap:18px;
+      padding:18px;border-radius:20px;background:var(--panel);border:1px solid var(--line);
+      box-shadow:var(--shadow);
+    }
+    .price-row strong{display:block;font-size:1.05rem;margin-bottom:4px}
+    .price-row span{color:#9ca3af;font-size:.95rem}
+    .pill{
+      min-width:112px;text-align:center;border-radius:14px;padding:10px 14px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));color:#111;font-weight:900;
+    }
+    .aside{
+      border-radius:28px;overflow:hidden;
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+      border:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    .aside-body{padding:24px}
+    .quick-list{display:grid;gap:12px}
+    .quick-item{
+      display:flex;justify-content:space-between;gap:14px;padding:14px 16px;border-radius:18px;
+      border:1px solid var(--line);background:rgba(0,0,0,.22);
+    }
+    .quick-item strong:last-child{color:#ffbe55}
+    .contact{
+      background:
+        linear-gradient(rgba(11,11,12,.80), rgba(11,11,12,.88)),
+        url('tow1.jpeg') center center / contain no-repeat,
+        #0d0d0d;
+      border-top:1px solid var(--line);
+    }
+    .contact-card{
+      max-width:860px;border-radius:32px;padding:34px;
+      background:linear-gradient(135deg, rgba(245,158,11,.94), rgba(251,146,60,.94));
+      color:#111;box-shadow:var(--shadow);
+    }
+    .contact-card h2{margin:0 0 10px;font-size:clamp(2rem,4vw,3.2rem);line-height:1.03}
+    .contact-card p{margin:0;font-size:1.06rem;color:rgba(17,17,17,.85)}
+    footer{
+      padding:24px 0 40px;color:#9ca3af;font-size:.96rem;text-align:center;
+      border-top:1px solid rgba(255,255,255,.08);
+    }
+    .floating{
+      position:fixed;right:18px;bottom:18px;z-index:50;
+      display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:999px;
+      background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;font-weight:900;
+      box-shadow:0 12px 24px rgba(0,0,0,.30);border:1px solid rgba(255,255,255,.14);
+    }
+    @media (max-width:980px){
+      .hero-grid,.tarifas-wrap,.grid{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:720px){
+      .nav-links{display:none}
+      .hero-grid{padding:36px 0 72px}
+      .stats{grid-template-columns:1fr 1fr}
+      .btn{width:100%}
+      .cta-row,.contact-actions{flex-direction:column}
+      .price-row{flex-direction:column}
+      .pill{width:100%;min-width:unset}
+      .floating{left:16px;right:16px;justify-content:center}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-logo"><img src="logo.jpeg" alt="GB Asistencia 24H"></div>
+        <div class="brand-text">
+          <strong>GB Asistencia 24H</strong>
+          <span>Terrassa · Vacarisses · Barcelona</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a class="btn btn-secondary" href="#servicios">Servicios</a>
+        <a class="btn btn-secondary" href="#tarifas">Tarifas</a>
+        <a class="btn btn-primary" href="tel:+34642506916">Llamar ahora</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Servicio rápido · Económico · Profesional</div>
+        <h1>GB Asistencia 24H</h1>
+        <p class="lead">Grúa asistencia en carretera 24 horas en Terrassa, Vacarisses y alrededores.</p>
+        <p class="lead">Servicio rápido, económico y profesional.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+34642506916">📞 642 506 916</a>
+          <a class="btn btn-secondary" href="https://wa.me/34642506916?text=Hola%20GB%20Asistencia%2024H,%20necesito%20asistencia" target="_blank" rel="noopener">💬 WhatsApp</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>24H</strong><span>Disponibilidad</span></div>
+          <div class="stat"><strong>60€</strong><span>Tarifa desde</span></div>
+          <div class="stat"><strong>Rápido</strong><span>Atención directa</span></div>
+          <div class="stat"><strong>BCN</strong><span>Provincia y alrededores</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-top"></div>
+        <div class="hero-card-bottom">
+          <h2>Asistencia y traslado de vehículos</h2>
+          <p>Servicio para turismos, motos, maquinaria industrial ligera, furgones y caravanas. Medio y largo recorrido, consultar disponibilidad.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="servicios" class="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Nuestros servicios</div>
+        <h2>Soluciones rápidas para asistencia y traslado</h2>
+        <p>Atención rápida para particulares y profesionales.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-image"><img src="tow1.jpeg" alt="Grúa para traslado de vehículos"></div>
+          <div class="card-body">
+            <h3>Traslado de vehículos</h3>
+            <p>Traslado para todo tipo de turismos, motos, maquinaria industrial ligera, furgones y caravanas.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image"><img src="tow2.jpeg" alt="Asistencia en carretera"></div>
+          <div class="card-body">
+            <h3>Asistencia en carretera</h3>
+            <p>Servicio de asistencia en carretera 24 horas con atención rápida y disponibilidad inmediata.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image"><img src="jack.jpeg" alt="Cambio de rueda"></div>
+          <div class="card-body">
+            <h3>Cambio de rueda</h3>
+            <p>Cambio de rueda rápido y seguro para que puedas continuar tu trayecto lo antes posible.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image"><img src="puncture.jpeg" alt="Reparación de pinchazos"></div>
+          <div class="card-body">
+            <h3>Reparación de pinchazos</h3>
+            <p>Soluciones prácticas para pinchazos e incidencias leves cuando sea viable en el momento.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image"><img src="booster.jpeg" alt="Arranque de batería"></div>
+          <div class="card-body">
+            <h3>Arranque de batería</h3>
+            <p>Asistencia para baterías descargadas y problemas de arranque del vehículo.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image"><img src="opening.jpeg" alt="Apertura de vehículos"></div>
+          <div class="card-body">
+            <h3>Apertura de vehículos</h3>
+            <p>Apertura de vehículos con rapidez y cuidado cuando no puedes acceder a tu coche.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarifas">
+    <div class="container tarifas-wrap">
+      <div>
+        <div class="section-head">
+          <div class="kicker">Tarifas</div>
+          <h2>Precios claros y respuesta rápida</h2>
+          <p>Tarifas de traslado Terrassa / Vacarisses. Resto de poblaciones: consultar precio exacto en pocos minutos.</p>
+        </div>
+
+        <div class="pricing-list">
+          <div class="price-row">
+            <div><strong>Zona 1 · hasta 10 km</strong><span>Terrassa, Vacarisses y zonas cercanas.</span></div>
+            <div class="pill">60€</div>
+          </div>
+          <div class="price-row">
+            <div><strong>Zona 2 · 11–30 km</strong><span>Sabadell, Sant Cugat, Castellar, Martorell y cercanías.</span></div>
+            <div class="pill">75€</div>
+          </div>
+          <div class="price-row">
+            <div><strong>Zona 3 · 31–50 km</strong><span>Barcelona ciudad, Granollers, Badalona, Mataró y alrededores.</span></div>
+            <div class="pill">90€</div>
+          </div>
+          <div class="price-row">
+            <div><strong>Zona 4 · 51–80 km</strong><span>Desplazamientos más largos dentro del área indicada.</span></div>
+            <div class="pill">Desde 115€</div>
+          </div>
+          <div class="price-row">
+            <div><strong>Más de 80 km</strong><span>Consultar precio y disponibilidad.</span></div>
+            <div class="pill">Consultar</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="aside">
+        <div class="aside-body">
+          <div class="kicker" style="margin-bottom:12px">Servicios rápidos</div>
+          <div class="quick-list">
+            <div class="quick-item"><strong>Cambio de rueda</strong><strong>35€</strong></div>
+            <div class="quick-item"><strong>Pinchazos</strong><strong>30€</strong></div>
+            <div class="quick-item"><strong>Arranque batería</strong><strong>30€</strong></div>
+            <div class="quick-item"><strong>Apertura vehículo</strong><strong>55€</strong></div>
+            <div class="quick-item"><strong>Medio y largo recorrido</strong><strong>Consultar</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-card">
+        <div class="kicker" style="color:#111;opacity:.8">Contacto</div>
+        <h2>¿Necesitas asistencia ahora?</h2>
+        <p>Llámanos o escríbenos por WhatsApp. Servicio 24 horas en Vacarisses, Terrassa y provincia de Barcelona.</p>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="tel:+34642506916">📞 642 506 916</a>
+          <a class="btn btn-lightline" href="https://wa.me/34642506916?text=Hola%20GB%20Asistencia%2024H,%20necesito%20asistencia" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a class="btn btn-lightline" href="mailto:gb.asistencia24@gmail.com">✉️ gb.asistencia24@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 GB Asistencia 24H · Servicio 24 horas en Vacarisses, Terrassa y provincia de Barcelona<br>
+    Web desarrollada por Albert Rodriguez Llamas
+  </footer>
+
+  <a class="floating" href="https://wa.me/34642506916?text=Hola%20GB%20Asistencia%2024H,%20necesito%20asistencia" target="_blank" rel="noopener">💬 WhatsApp</a>
+</body>
+</html>
